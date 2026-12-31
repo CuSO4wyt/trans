@@ -1,0 +1,41 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+settings.json
+*.key
+*.pem
+
+# Python and editor state
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.vscode/
+.idea/
+.DS_Store
+
+# Private inputs and generated files
+output/
+outputs/
+recordings/
+*.txt
+!requirements.txt
+*.log
+*.wav
+*.aiff
+*.m4a
+*.mp3
+*.flac
+*.ogg
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.avi
+*.srt
+*.vtt
+*.pt
